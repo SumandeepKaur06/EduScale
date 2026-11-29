@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+*.log
+*.sql
+backend/uploads/
+
+# Temporary files
+*.zip
+App-css.txt
+App-inspection.txt
+Frontend-files.txt
+Frontend-package.txt
+Index-css.txt
+Project-routes.txt
+test.txt
+test-project.txt

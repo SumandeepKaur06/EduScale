@@ -1,0 +1,10 @@
+﻿{
+  "name": "eduscale",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "docker compose up -d --build && npm run open",
+    "open": "powershell -NoProfile -Command \"Start-Process 'http://localhost:5173'; Write-Host 'EduScale URL: http://localhost:5173'\"",
+    "stop": "docker compose down"
+  }
+}
